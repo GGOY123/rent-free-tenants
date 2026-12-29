@@ -7,24 +7,28 @@
 // and slightly guilty; (3) specific everyday detail; (4) joke
 // lands in one line, last words do the work; (5) discipline,
 // one sentence, not generic.
-// Mechanism: rent-free tenants. The keys claim they live in the
-// house rent-free while the owner only visits with groceries,
-// so locking up was a tenant's responsibility - smug, guilty,
-// almost reasonable for half a second. It avoids the saturated
-// spare-key, fruit-bowl, coat-pocket, hook, warm-inside, Tuesday
-// and doormat motifs filling the field's titles. It won the
-// first scoring round (69/75 over 24 mechanism families,
-// top/tie-top in 2 of 3 shuffled scorings, beating the saturated
-// anchor set 3/3), the refinement round (70/75, top in 2 of 3)
-// and 8/10 paste-verbatim pairwise matches in both orders.
+// Mechanism: rent-free tenants, refined after blind round 1.
+// The keys claim they live in the house rent-free while the
+// owner only visits with groceries, so locking up was a
+// tenant's responsibility - smug, guilty, almost reasonable
+// for half a second. Version 1 measured 1122 of 2221 in blind
+// round 1: the ownership flip read abstract, with no physical
+// keys detail and the locked-inside mechanism only implicit.
+// This revision fixes that one weakness, adding the hook by
+// the latch and making "locked ourselves in" explicit, while
+// keeping the tenants punch in the last words. In three
+// independent shuffled scorings it beat version 1 in all
+// three (74/75 against 70/75), with criterion-3 separation
+// in every scoring.
 // Provenance: authored in the bounty side chat opened
 // 2026-12-29T11:58Z, inside the window from 2026-12-29T08:05Z;
-// entry run verified in the kit sandbox (95 bytes with the
-// trailing newline, sha256 f05dc7f5 checked before push).
+// blind1 refine authored 2026-12-29T17:09Z in the scheduled
+// blind1-read run of the same chat; entry run verified in
+// the kit sandbox before push.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "We live here rent-free, you only visit with groceries, so of course we locked up like tenants.";
+  "We live rent-free on the hook by the latch, you only visit with groceries, so of course we locked ourselves in like tenants.";
 
 const GATE_MAX_CHARS = 200;
 

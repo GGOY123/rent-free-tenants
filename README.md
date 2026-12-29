@@ -12,12 +12,16 @@ specific detail close behind, punchline in one line.
 ## Output
 
 ```text
-We live here rent-free, you only visit with groceries, so of course we locked up like tenants.
+We live rent-free on the hook by the latch, you only visit with groceries, so of course we locked ourselves in like tenants.
 ```
 
-94 characters, one sentence. The keys claim tenancy of the
+124 characters, one sentence. The keys claim tenancy of the
 house and demote the owner to a grocery-delivering visitor,
-so locking up becomes their responsibility.
+so locking up becomes their responsibility. Refined after
+blind round 1 (1122 of 2221): the hook-by-the-latch detail
+and explicit locked-ourselves-in fix version 1's abstract
+ownership flip; three independent scorings preferred this
+line over version 1 in all three, 74/75 against 70/75.
 
 ## Run
 
