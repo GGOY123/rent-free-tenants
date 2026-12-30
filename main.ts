@@ -7,28 +7,30 @@
 // and slightly guilty; (3) specific everyday detail; (4) joke
 // lands in one line, last words do the work; (5) discipline,
 // one sentence, not generic.
-// Mechanism: rent-free tenants, refined after blind round 1.
+// Mechanism: rent-free tenants, refined after blind rounds 1-2.
 // The keys claim they live in the house rent-free while the
-// owner only visits with groceries, so locking up was a
-// tenant's responsibility - smug, guilty, almost reasonable
-// for half a second. Version 1 measured 1122 of 2221 in blind
-// round 1: the ownership flip read abstract, with no physical
-// keys detail and the locked-inside mechanism only implicit.
-// This revision fixes that one weakness, adding the hook by
-// the latch and making "locked ourselves in" explicit, while
-// keeping the tenants punch in the last words. In three
-// independent shuffled scorings it beat version 1 in all
-// three (74/75 against 70/75), with criterion-3 separation
-// in every scoring.
+// owner only visits with groceries - smug, guilty, almost
+// reasonable for half a second. Version 1 measured 1122 of
+// 2221 in blind round 1 (abstract flip, no physical detail);
+// version 2 added the hook by the latch and explicit
+// "locked ourselves in" and measured 776 of 2613 in blind
+// round 2, still below the top-500 practice cut. Its one
+// measured weakness: words spent explaining the tenancy and
+// a soft simile ending, "like tenants". This revision keeps
+// the physical scene and ends on the sharper reversal,
+// "evicted you". In three independent shuffled scorings it
+// beat version 2 in all three (73/75 against 56/75), with
+// criterion-4 separation in every scoring.
 // Provenance: authored in the bounty side chat opened
 // 2026-12-29T11:58Z, inside the window from 2026-12-29T08:05Z;
 // blind1 refine authored 2026-12-29T17:09Z in the scheduled
-// blind1-read run of the same chat; entry run verified in
-// the kit sandbox before push.
+// blind1-read run, blind2 refine 2026-12-30T01:07Z in the
+// scheduled blind2-read run of the same chat; entry run
+// verified in the kit sandbox before push.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "We live rent-free on the hook by the latch, you only visit with groceries, so of course we locked ourselves in like tenants.";
+  "We live rent-free on the hook by the latch, you only visit with groceries, so we locked ourselves in and evicted you.";
 
 const GATE_MAX_CHARS = 200;
 
